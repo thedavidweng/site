@@ -17,7 +17,7 @@
     "@fontsource/ibm-plex-sans": "^5.3.1",
     "@fontsource/jetbrains-mono": "^5.3.1",
     "knip": "^6.51.0",
-    "lucide-static": "^1.87.0",
+    "lucide-static": "^1.94.0",
     "oxlint": "^1.97.0",
     "vitepress": "2.0.0-alpha.21"
   }
