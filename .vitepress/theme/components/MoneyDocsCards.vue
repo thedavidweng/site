@@ -18,7 +18,6 @@ const docs = [
       <VPLink v-for="doc in docs" :key="doc.path" class="money-doc-card" :href="doc.path">
         <span class="money-doc-card-title">{{ doc.title }}</span>
         <span class="money-doc-card-desc">{{ doc.desc }}</span>
-        <span class="money-doc-card-arrow">Open →</span>
       </VPLink>
     </div>
   </div>
